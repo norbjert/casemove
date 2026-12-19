@@ -23162,6 +23162,72 @@
       "loot_list_rare_item_footer": "#crate_community_15_unusual_lootlist",
       "loot_list_rare_item_name": "#crate_community_15_unusual_itemname"
     },
+    "5182": {
+      "name": "prestige coin 2027",
+      "prefab": "prestige_coin",
+      "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+      "item_description": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "image_inventory": "econ/status_icons/service_medal_2027_lvl1",
+      "attributes": {
+        "prestige year": 2027,
+        "pedestal display model": "models/inventory_items/service_medal_2027_lvl1.vmdl"
+      }
+    },
+    "5183": {
+      "name": "prestige coin 2027 level 2",
+      "prefab": "prestige_coin",
+      "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+      "item_description": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "image_inventory": "econ/status_icons/service_medal_2027_lvl2",
+      "attributes": {
+        "prestige year": 2027,
+        "pedestal display model": "models/inventory_items/service_medal_2027_lvl2.vmdl"
+      }
+    },
+    "5184": {
+      "name": "prestige coin 2027 level 3",
+      "prefab": "prestige_coin",
+      "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+      "item_description": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "image_inventory": "econ/status_icons/service_medal_2027_lvl3",
+      "attributes": {
+        "prestige year": 2027,
+        "pedestal display model": "models/inventory_items/service_medal_2027_lvl3.vmdl"
+      }
+    },
+    "5185": {
+      "name": "prestige coin 2027 level 4",
+      "prefab": "prestige_coin",
+      "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+      "item_description": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "image_inventory": "econ/status_icons/service_medal_2027_lvl4",
+      "attributes": {
+        "prestige year": 2027,
+        "pedestal display model": "models/inventory_items/service_medal_2027_lvl4.vmdl"
+      }
+    },
+    "5186": {
+      "name": "prestige coin 2027 level 5",
+      "prefab": "prestige_coin",
+      "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+      "item_description": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "image_inventory": "econ/status_icons/service_medal_2027_lvl5",
+      "attributes": {
+        "prestige year": 2027,
+        "pedestal display model": "models/inventory_items/service_medal_2027_lvl5.vmdl"
+      }
+    },
+    "5187": {
+      "name": "prestige coin 2027 level 6",
+      "prefab": "prestige_coin",
+      "item_name": "#CSGO_Collectible_GlobalGeneral2027",
+      "item_description": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "image_inventory": "econ/status_icons/service_medal_2027_lvl6",
+      "attributes": {
+        "prestige year": 2027,
+        "pedestal display model": "models/inventory_items/service_medal_2027_lvl6.vmdl"
+      }
+    },
     "5200": {
       "name": "customplayer_tm_phoenix",
       "prefab": "customplayer",
@@ -25513,7 +25579,7 @@
       "name": "crate_sticker_pack_singapore2026_all",
       "item_description": "#CSGO_crate_sticker_pack_singapore2026_all_desc",
       "image_inventory": "econ/tournaments/major_credits",
-      "prefab": "singapore2026_sticker_capsule_prefab_volatile volatile_pricing_stickercap_2050",
+      "prefab": "singapore2026_sticker_capsule_prefab_volatile singapore2026_sticker_pricing_data",
       "attributes": {
         "set supply crate series": 483
       }
@@ -25610,6 +25676,16 @@
       "prefab": "singapore2026_sticker_capsule_prefab_volatile volatile_pricing_souvenirs_2050",
       "attributes": {
         "set supply crate series": 177
+      }
+    },
+    "5425": {
+      "item_name": "#CSGO_crate_sticker_pack_singapore2026_all",
+      "name": "crate_sticker_pack_singapore2026_champion",
+      "item_description": "#CSGO_crate_sticker_pack_singapore2026_all_desc",
+      "image_inventory": "econ/tournaments/major_credits",
+      "prefab": "singapore2026_sticker_capsule_prefab_volatile singapore2026_sticker_pricing_data",
+      "attributes": {
+        "set supply crate series": 485
       }
     },
     "5500": {
@@ -46399,6 +46475,9 @@
       "attributes": {
         "volatile container": 3
       }
+    },
+    "singapore2026_sticker_pricing_data": {
+      "prefab": "volatile_pricing_stickercap_2050"
     },
     "singapore2026_signature_capsule_prefab": {
       "prefab": "singapore2026_sticker_capsule_prefab",
@@ -166030,6 +166109,206 @@
       "tournament_event_id": 27,
       "tournament_team_id": 127,
       "tournament_player_id": 177517735
+    },
+    "12711": {
+      "name": "singapore2026_signature_fallen_champion",
+      "item_name": "#StickerKit_singapore2026_signature_fallen_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_fallen_champion",
+      "sticker_material": "singapore2026/sig_fallen_champion",
+      "item_rarity": "rare",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 424467
+    },
+    "12712": {
+      "name": "singapore2026_signature_fallen_foil_champion",
+      "item_name": "#StickerKit_singapore2026_signature_fallen_foil_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_fallen_foil_champion",
+      "sticker_material": "singapore2026/sig_fallen_champion_foil",
+      "item_rarity": "mythical",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 424467
+    },
+    "12713": {
+      "name": "singapore2026_signature_fallen_holo_champion",
+      "item_name": "#StickerKit_singapore2026_signature_fallen_holo_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_fallen_holo_champion",
+      "sticker_material": "singapore2026/sig_fallen_champion_holo",
+      "item_rarity": "legendary",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 424467
+    },
+    "12714": {
+      "name": "singapore2026_signature_fallen_gold_champion",
+      "item_name": "#StickerKit_singapore2026_signature_fallen_gold_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_fallen_gold_champion",
+      "sticker_material": "singapore2026/sig_fallen_champion_gold",
+      "item_rarity": "ancient",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 424467
+    },
+    "12715": {
+      "name": "singapore2026_signature_kscerato_champion",
+      "item_name": "#StickerKit_singapore2026_signature_kscerato_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_kscerato_champion",
+      "sticker_material": "singapore2026/sig_kscerato_champion",
+      "item_rarity": "rare",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 98234764
+    },
+    "12716": {
+      "name": "singapore2026_signature_kscerato_foil_champion",
+      "item_name": "#StickerKit_singapore2026_signature_kscerato_foil_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_kscerato_foil_champion",
+      "sticker_material": "singapore2026/sig_kscerato_champion_foil",
+      "item_rarity": "mythical",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 98234764
+    },
+    "12717": {
+      "name": "singapore2026_signature_kscerato_holo_champion",
+      "item_name": "#StickerKit_singapore2026_signature_kscerato_holo_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_kscerato_holo_champion",
+      "sticker_material": "singapore2026/sig_kscerato_champion_holo",
+      "item_rarity": "legendary",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 98234764
+    },
+    "12718": {
+      "name": "singapore2026_signature_kscerato_gold_champion",
+      "item_name": "#StickerKit_singapore2026_signature_kscerato_gold_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_kscerato_gold_champion",
+      "sticker_material": "singapore2026/sig_kscerato_champion_gold",
+      "item_rarity": "ancient",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 98234764
+    },
+    "12719": {
+      "name": "singapore2026_signature_molodoy_champion",
+      "item_name": "#StickerKit_singapore2026_signature_molodoy_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_molodoy_champion",
+      "sticker_material": "singapore2026/sig_molodoy_champion",
+      "item_rarity": "rare",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 240716562
+    },
+    "12720": {
+      "name": "singapore2026_signature_molodoy_foil_champion",
+      "item_name": "#StickerKit_singapore2026_signature_molodoy_foil_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_molodoy_foil_champion",
+      "sticker_material": "singapore2026/sig_molodoy_champion_foil",
+      "item_rarity": "mythical",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 240716562
+    },
+    "12721": {
+      "name": "singapore2026_signature_molodoy_holo_champion",
+      "item_name": "#StickerKit_singapore2026_signature_molodoy_holo_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_molodoy_holo_champion",
+      "sticker_material": "singapore2026/sig_molodoy_champion_holo",
+      "item_rarity": "legendary",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 240716562
+    },
+    "12722": {
+      "name": "singapore2026_signature_molodoy_gold_champion",
+      "item_name": "#StickerKit_singapore2026_signature_molodoy_gold_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_molodoy_gold_champion",
+      "sticker_material": "singapore2026/sig_molodoy_champion_gold",
+      "item_rarity": "ancient",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 240716562
+    },
+    "12723": {
+      "name": "singapore2026_signature_yekindar_champion",
+      "item_name": "#StickerKit_singapore2026_signature_yekindar_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_yekindar_champion",
+      "sticker_material": "singapore2026/sig_yekindar_champion",
+      "item_rarity": "rare",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 174136197
+    },
+    "12724": {
+      "name": "singapore2026_signature_yekindar_foil_champion",
+      "item_name": "#StickerKit_singapore2026_signature_yekindar_foil_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_yekindar_foil_champion",
+      "sticker_material": "singapore2026/sig_yekindar_champion_foil",
+      "item_rarity": "mythical",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 174136197
+    },
+    "12725": {
+      "name": "singapore2026_signature_yekindar_holo_champion",
+      "item_name": "#StickerKit_singapore2026_signature_yekindar_holo_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_yekindar_holo_champion",
+      "sticker_material": "singapore2026/sig_yekindar_champion_holo",
+      "item_rarity": "legendary",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 174136197
+    },
+    "12726": {
+      "name": "singapore2026_signature_yekindar_gold_champion",
+      "item_name": "#StickerKit_singapore2026_signature_yekindar_gold_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_yekindar_gold_champion",
+      "sticker_material": "singapore2026/sig_yekindar_champion_gold",
+      "item_rarity": "ancient",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 174136197
+    },
+    "12727": {
+      "name": "singapore2026_signature_yuurih_champion",
+      "item_name": "#StickerKit_singapore2026_signature_yuurih_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_yuurih_champion",
+      "sticker_material": "singapore2026/sig_yuurih_champion",
+      "item_rarity": "rare",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 204704832
+    },
+    "12728": {
+      "name": "singapore2026_signature_yuurih_foil_champion",
+      "item_name": "#StickerKit_singapore2026_signature_yuurih_foil_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_yuurih_foil_champion",
+      "sticker_material": "singapore2026/sig_yuurih_champion_foil",
+      "item_rarity": "mythical",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 204704832
+    },
+    "12729": {
+      "name": "singapore2026_signature_yuurih_holo_champion",
+      "item_name": "#StickerKit_singapore2026_signature_yuurih_holo_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_yuurih_holo_champion",
+      "sticker_material": "singapore2026/sig_yuurih_champion_holo",
+      "item_rarity": "legendary",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 204704832
+    },
+    "12730": {
+      "name": "singapore2026_signature_yuurih_gold_champion",
+      "item_name": "#StickerKit_singapore2026_signature_yuurih_gold_champion",
+      "description_string": "#StickerKit_desc_singapore2026_signature_yuurih_gold_champion",
+      "sticker_material": "singapore2026/sig_yuurih_champion_gold",
+      "item_rarity": "ancient",
+      "tournament_event_id": 27,
+      "tournament_team_id": 85,
+      "tournament_player_id": 204704832
     }
   },
   "music_kits": {
