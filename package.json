@@ -210,6 +210,13 @@
     "minimatch": "^11.0.1",
     "ip-address": ">=10.1.1",
     "adm-zip": "^0.6.0",
-    "undici": "^7.28.0"
+    "undici": "^7.28.0",
+    "tar": "^8.2.3",
+    "electron-updater": {
+      "semver": "^7.8.6"
+    },
+    "app-builder-lib": {
+      "semver": "^7.8.6"
+    }
   }
 }
